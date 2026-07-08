@@ -2,6 +2,10 @@
 
 This repository is organized for learning and experimentation with PN532 NFC/RFID hardware and Arduino development.
 
+## About
+
+This project is designed for educational use, demonstrating how to work with PN532 NFC/RFID modules on Arduino-compatible hardware. It includes multiple transport implementations, sample sketches, and reference documentation to help learners understand how NFC communication works across UART, I2C, SPI, and software-serial interfaces.
+
 ## Repository Layout
 
 - `libraries/`
